@@ -1,0 +1,4 @@
+deep-translator
+faster-whisper
+requests
+yt-dlp
